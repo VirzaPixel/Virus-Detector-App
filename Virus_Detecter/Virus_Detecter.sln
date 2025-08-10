@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Virus_Detecter", "Virus_Detecter\Virus_Detecter.csproj", "{8E71758C-8E54-43C2-B8B8-5145A514CD07}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "VirusDetector", "VirusDetector\VirusDetector.vdproj", "{EAB138AB-D77F-4CD4-80AB-3E1C4D07518A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8E71758C-8E54-43C2-B8B8-5145A514CD07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E71758C-8E54-43C2-B8B8-5145A514CD07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E71758C-8E54-43C2-B8B8-5145A514CD07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E71758C-8E54-43C2-B8B8-5145A514CD07}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EAB138AB-D77F-4CD4-80AB-3E1C4D07518A}.Debug|Any CPU.ActiveCfg = Debug
+		{EAB138AB-D77F-4CD4-80AB-3E1C4D07518A}.Debug|Any CPU.Build.0 = Debug
+		{EAB138AB-D77F-4CD4-80AB-3E1C4D07518A}.Release|Any CPU.ActiveCfg = Release
+		{EAB138AB-D77F-4CD4-80AB-3E1C4D07518A}.Release|Any CPU.Build.0 = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9D57ADC9-89D3-4509-8EAC-7736788D0595}
+	EndGlobalSection
+EndGlobal
